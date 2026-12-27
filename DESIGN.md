@@ -347,6 +347,9 @@ Three plain facts below the create card, a binding user choice that replaced an 
 ### Navigation
 The header only. Wordmark: a 32px Confident Blue tile (9px radius) with a white 16px lock, then "Hemmelig" in the wordmark style; it links home. Right side: a 44px recessed EN/NO segmented control (the active segment is a raised Paper White chip with a subtle shadow; `aria-pressed`) and a 44px square theme toggle showing the sun or the moon.
 
+### Footer signature
+One x99 signature ("Running on x99" / "Kjører på x99") centred at the bottom of every route, linking to x99.no in a new tab. Lettering in Slate Muted, logo in Ink, no border or fill. The eyes blink once on hover and focus, and stay still under reduced motion.
+
 ### Motion
 - **Rise:** each route's content (and the burn panel and passphrase field) fades in from 6px below over 280ms on `cubic-bezier(0.16, 1, 0.3, 1)`. Content is visible by default; there is one entrance per route.
 - **Check draw:** the link page's check stroke draws over 420ms after a 180ms delay, same curve.

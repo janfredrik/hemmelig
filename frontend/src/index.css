@@ -206,6 +206,17 @@
 }
 
 @layer components {
+  .x99-sig {
+    @apply inline-block px-2 py-2.5 leading-none text-app-muted hover:text-app-ink focus-visible:-outline-offset-2 transition-colors;
+  }
+  .x99-mark { @apply text-app-ink; }
+  .x99-eye { transform-box: fill-box; transform-origin: center; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .x99-sig:is(:hover, :focus-visible) .x99-eye { animation: x99-blink 320ms 120ms ease-in-out; }
+  }
+  @keyframes x99-blink { 45%, 55% { scale: 1 0.08; } }
+
   @keyframes rise {
     from { opacity: 0; transform: translateY(6px); }
     to   { opacity: 1; transform: none; }

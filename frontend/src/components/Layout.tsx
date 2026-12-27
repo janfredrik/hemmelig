@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { LockIcon, MoonIcon, SunIcon } from './Icons'
+import X99Signature from './X99Signature'
 import { Lang, useLang } from '../i18n'
 
 function useTheme() {
@@ -67,6 +68,11 @@ export default function Layout({ children, center = false }: { children: React.R
       <main className={`flex-1 px-4 sm:px-10 py-8 sm:py-12 ${center ? 'flex flex-col items-center justify-center' : ''}`}>
         {children}
       </main>
+
+      {/* Sits inside main's bottom padding from 640px, so the create page still fits 1440x900. */}
+      <footer className="flex justify-center px-4 pb-3 sm:-mt-9 sm:pb-0">
+        <X99Signature />
+      </footer>
     </div>
   )
 }
